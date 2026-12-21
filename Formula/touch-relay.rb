@@ -1,8 +1,8 @@
 class TouchRelay < Formula
   desc "Run tasks from another Mac with Claude, after Touch ID approval"
   homepage "https://github.com/juliangodfreybird-rgb/touch-relay"
-  url "https://github.com/juliangodfreybird-rgb/touch-relay/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "e431ba6258f78606b441bc344e29b81e942a4ec7e85038042208fc2befd6f550"
+  url "https://github.com/juliangodfreybird-rgb/touch-relay/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "f80c034fe1bd15dbc4480f1c20d0f57a4129949738a3c6487702747f910bf6c8"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
